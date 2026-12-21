@@ -12,7 +12,7 @@ I turn AI into measurable results in day-to-day operations. I work in continuous
 - **Ship with proof**: `proof` keeps "done" honest by tracking edits against test runs; `preflight` deploys only on green; `handoff` resumes a session in seconds.
 - **Keep the agent safe**: `garde-fous` masks secrets and blocks destructive commands and real trading orders.
 
-**[versailles-1789](https://github.com/justingaillard/versailles-1789)** — a first-person, real-scale exploration of the Palace and Gardens of Versailles in the browser (Three.js). Geometry is measured on IGN LiDAR and OpenStreetMap surveys by a build pipeline, and each phase is checked by numeric scripts. Work in progress. [Live demo](https://versailles-1789.jgail.workers.dev).
+**[versailles-1789](https://github.com/justingaillard/versailles-1789)** — a first-person, real-scale exploration of the Palace and Gardens of Versailles in the browser (Three.js), with geometry measured on IGN LiDAR and OpenStreetMap surveys. Work in progress: the repository only shows screenshots; the game is not published.
 
 **[calibre-3d](https://github.com/justingaillard/calibre-3d)** — an interactive 3D explorer of mechanical watch movements (React, Three.js, TypeScript). A kinematic simulation engine separate from the renderer, 170 tests, everything generated procedurally. Work in progress. [Live demo](https://calibre.jgail.workers.dev).
 
